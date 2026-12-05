@@ -16,7 +16,7 @@ Réalisé par :
 **Mariem Mato TOURAKI**
 
 Classe : **L3 GLSI A**  
-Enseignant : *à compléter*
+Enseignant : Dr GUEYE
 
 Année universitaire 2026-2027
 
