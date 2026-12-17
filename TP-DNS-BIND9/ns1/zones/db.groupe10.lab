@@ -1,0 +1,20 @@
+$TTL 604800
+@   IN SOA ns1.groupe10.lab. admin.groupe10.lab. (
+        2026121602 ; serial
+        604800     ; refresh
+        86400      ; retry
+        2419200    ; expire
+        604800 )   ; negative cache
+@       IN NS  ns1.groupe10.lab.
+@       IN NS  ns2.groupe10.lab.
+@       IN MX  10 mail.groupe10.lab.
+@       IN TXT "v=spf1 mx -all"
+ns1     IN A   192.168.10.10
+ns2     IN A   192.168.10.11
+dhcp    IN A   192.168.10.5
+srv-web IN A   192.168.10.20
+client1 IN A   192.168.10.50
+mail    IN A   192.168.10.20
+ssh     IN CNAME srv-web
+novnc   IN CNAME srv-web
+test IN A 192.168.10.99

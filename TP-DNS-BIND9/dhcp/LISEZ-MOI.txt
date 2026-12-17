@@ -1,0 +1,15 @@
+Placer ici le fichier /etc/kea/kea-dhcp4.conf de la machine dhcp :
+
+  sudo cp /etc/kea/kea-dhcp4.conf ~/ && sudo chown $USER ~/kea-dhcp4.conf
+
+AVANT de le versionner, vérifier qu'il ne contient aucun mot de passe
+(par exemple celui d'une base MySQL) :
+
+  grep -n -i password kea-dhcp4.conf
+
+Remplacer toute valeur trouvée par CHANGE_ME.
+
+Options DNS distribuées par Kea pour le réseau 192.168.10.0/24 :
+  routers              192.168.10.5
+  domain-name-servers  192.168.10.10, 192.168.10.11
+  domain-name          groupe10.lab

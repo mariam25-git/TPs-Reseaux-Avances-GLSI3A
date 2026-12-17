@@ -1,0 +1,15 @@
+include "/etc/bind/transfer.key";
+zone "groupe10.lab" {
+    type primary;
+    file "/etc/bind/zones/db.groupe10.lab";
+    allow-transfer { key transfer-key; };
+    also-notify { 192.168.10.11; };
+    notify yes;
+};
+zone "10.168.192.in-addr.arpa" {
+    type primary;
+    file "/etc/bind/zones/db.192.168.10";
+    allow-transfer { key transfer-key; };
+    also-notify { 192.168.10.11; };
+    notify yes;
+};
